@@ -1,7 +1,26 @@
 #include <iostream>
 using namespace std;
 
+//Problem 6
+/*int main() {
+    int n[26] = {0};
+    char ch;
+    cout << "Enter characters (enter '0' to stop):\n";
+    while (true) {
+        cin >> ch;
+        if (ch == '0')
+            break;
+        if (ch >= 'a' && ch <= 'z')
+            n[ch - 'a']++;
+    }
+    cout << "\nNumbers of lowercase letters:\n";
+    for (int i = 0; i < 26; i++) {
+        if (n[i] > 0)
+            cout << char('a' + i) << " : " << n[i] << endl;
+    }
 
+    return 0;
+}*/
 
 //Problem 10
 /*int main() {
